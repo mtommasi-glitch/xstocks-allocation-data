@@ -39,18 +39,18 @@
       "label": "Kraken Earn NVDAx",
       "symbol": "wNVDAx",
       "balance": 3578.4274085670845,
-      "usd": 448700.9799755306,
+      "usd": 448480.3655808009,
       "deployedUsd": 663531.1747547736,
-      "idlePct": 40.34238518165592,
-      "queueAmount": 360.25582831659096,
-      "queueBuffered": 432.3069939799091,
-      "bufferReserve": 443.50716900524645,
-      "allocatable": 2702.613245581929,
-      "alloc90": 2432.351921,
-      "allocatablePct": 30.468653433987203,
+      "idlePct": 40.33054957734178,
+      "queueAmount": 360.255828316591,
+      "queueBuffered": 432.30699397990924,
+      "bufferReserve": 443.6373228320066,
+      "allocatable": 2702.4830917551685,
+      "alloc90": 2432.234782,
+      "allocatablePct": 30.458247679699003,
       "shortfall": 0,
       "disassembleAmount": 0
     }
   ],
-  "fetchedAt": "2026-12-11T04:33:51.783Z"
+  "fetchedAt": "2026-12-11T04:34:07.205Z"
 }

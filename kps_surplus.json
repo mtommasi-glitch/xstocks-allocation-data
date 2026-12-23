@@ -3,19 +3,19 @@
  "kpsPrice": 1.014613,
  "kpsUsdc": 87411553,
  "debt": {
-  "PYUSD/kBTC": 87401818,
+  "PYUSD/kBTC": 87401884,
   "RLUSD/kBTC": 0
  },
- "debtTotal": 87401818,
- "surplus": 9735,
- "borrowPyusd": 9700,
+ "debtTotal": 87401884,
+ "surplus": 9669,
+ "borrowPyusd": 9600,
  "collateralKbtc": 3386.0,
  "btcPrice": 46978,
  "hfNow": 1.565,
  "hfAfter": 1.565,
  "ltvAfter": 54.95,
  "marketLiquidity": 13793166,
- "wbtcOut": 0.206,
- "fetchedAt": "2026-12-23T17:27:52Z",
+ "wbtcOut": 0.204,
+ "fetchedAt": "2026-12-23T17:35:49Z",
  "source": "github-actions kps-surplus.py"
 }

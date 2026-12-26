@@ -8,13 +8,13 @@
       "usd": 247856.61074874617,
       "deployedUsd": 631151.5829872306,
       "idlePct": 28.197303792505213,
-      "queueAmount": 417.218490934283,
-      "queueBuffered": 500.6621891211396,
+      "queueAmount": 417.21849093428307,
+      "queueBuffered": 500.66218912113965,
       "bufferReserve": 58.936816565293036,
       "allocatable": 0,
       "alloc90": 0,
       "allocatablePct": 0,
-      "shortfall": 168.29032487019532,
+      "shortfall": 168.29032487019538,
       "disassembleAmount": 168.290324
     },
     {
@@ -39,18 +39,18 @@
       "label": "Kraken Earn NVDAx",
       "symbol": "wNVDAx",
       "balance": 3319.6158987129716,
-      "usd": 468603.2152740223,
+      "usd": 468301.37201241776,
       "deployedUsd": 1296869.8278115224,
-      "idlePct": 26.54264346370518,
+      "idlePct": 26.530082297916856,
       "queueAmount": 1179.1749500907183,
       "queueBuffered": 1415.0099401088619,
-      "bufferReserve": 625.336339097548,
-      "allocatable": 1279.2696195065616,
-      "alloc90": 1151.342657,
-      "allocatablePct": 10.228652482860145,
+      "bufferReserve": 625.632416333218,
+      "allocatable": 1278.9735422708918,
+      "alloc90": 1151.076188,
+      "allocatablePct": 10.2214456035291,
       "shortfall": 0,
       "disassembleAmount": 0
     }
   ],
-  "fetchedAt": "2026-12-26T19:27:40.863Z"
+  "fetchedAt": "2026-12-26T19:28:14.119Z"
 }

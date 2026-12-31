@@ -5,15 +5,15 @@
       "label": "Kraken Earn SPYx",
       "symbol": "wSPYx",
       "balance": 182.73317297849394,
-      "usd": 133780.7758871978,
+      "usd": 133830.56135722398,
       "deployedUsd": 562456.2107062883,
-      "idlePct": 19.214833233975938,
-      "queueAmount": 111.11798484243118,
-      "queueBuffered": 133.3415818109174,
-      "bufferReserve": 47.550028343567035,
-      "allocatable": 1.8415628240095003,
-      "alloc90": 1.657406,
-      "allocatablePct": 0.19364476617169485,
+      "idlePct": 19.22060948545731,
+      "queueAmount": 111.1179848424312,
+      "queueBuffered": 133.34158181091743,
+      "bufferReserve": 47.53573842618088,
+      "allocatable": 1.8558527413956298,
+      "alloc90": 1.670267,
+      "allocatablePct": 0.19520604947345224,
       "shortfall": 0,
       "disassembleAmount": 0
     },
@@ -52,5 +52,5 @@
       "disassembleAmount": 0
     }
   ],
-  "fetchedAt": "2026-12-31T15:27:28.287Z"
+  "fetchedAt": "2026-12-31T15:27:46.118Z"
 }
